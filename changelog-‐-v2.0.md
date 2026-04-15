@@ -15,3 +15,9 @@
 | **#11** | [BUG] Problema no mobile (menu quebrado). | ✅ Closed | [Fix #11](https://github.com/Matheus161509/uc-09-atualizacao-manutencao-software/issues/11) |
 | **#12** | [BUG] Copyright desatualizado. | ✅ Closed | [Fix #12](https://github.com/Matheus161509/uc-09-atualizacao-manutencao-software/issues/12) |
 
+## 🔥 O que foi melhorado:
+* Padronização com fix: (padrão de commit/issues).
+* Correção de ortografia (ex: ilegível, incorreto).
+* Títulos mais claros e profissionais.
+* Layout limpo e consistente.
+* Pronto para README.md ou documentação.
