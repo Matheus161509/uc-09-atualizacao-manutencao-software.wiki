@@ -1,5 +1,18 @@
 ## 👷🏾‍♂️ Melhorias e Correções realizadas:
 
+Durante a manutenção do sistema, foram identificados e corrigidos diversos problemas que impactavam a usabilidade, acessibilidade e funcionamento da aplicação.
+
+---
+
+## 📊 Status Geral
+
+- ✅ 12 bugs corrigidos
+- 🚀 Sistema atualizado e funcional
+- 📱 Melhorias em responsividade (mobile)
+- 🎨 Ajustes de acessibilidade e interface
+
+---
+
 | ID |💡 Descrição / Título |❓ Status |🔗 Link|
 | :--- | :--- | :--- | :--- |
 | **#01** | [BUG] Nome aparece "Patas Felizes" aparece junto na aba do navegador. | ✅ Closed | [Fix #1](https://github.com/Matheus161509/uc-09-atualizacao-manutencao-software/issues/1) |
