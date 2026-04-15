@@ -1,6 +1,6 @@
 ## 👷🏾‍♂️ Melhorias e Correções realizadas:
 
-| ID | Descrição / Título | Status | Link |
+| ID |💡 Descrição / Título |❓ Status |🔗 Link|
 | :--- | :--- | :--- | :--- |
 | **#01** | [BUG] Nome aparece "Patas Felizes" aparece junto na aba do navegador. | ✅ Closed | [Fix #1](https://github.com/Matheus161509/uc-09-atualizacao-manutencao-software/issues/1) |
 | **#02** | [BUG] Nomes que estão faltando Letras e que estão ilegiveis. | ✅ Closed | [Fix #2](https://github.com/Matheus161509/uc-09-atualizacao-manutencao-software/issues/2) |
